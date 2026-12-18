@@ -1,0 +1,100 @@
+[
+  {
+    "method": "map()",
+    "type": "array",
+    "syntax": "array.map(callback(element))",
+    "example": "[1, 2, 3, 4].map(n => n * 2)",
+    "result": "[2, 4, 6, 8]"
+  },
+  {
+    "method": "filter()",
+    "type": "array",
+    "syntax": "array.filter(callback(element))",
+    "example": "[10, 25, 30, 15].filter(n => n > 20)",
+    "result": "[25, 30]"
+  },
+  {
+    "method": "reduce()",
+    "type": "array",
+    "syntax": "array.reduce(callback(acc, val), initialValue)",
+    "example": "[1, 2, 3, 4].reduce((sum, n) => sum + n, 0)",
+    "result": "10"
+  },
+  {
+    "method": "find()",
+    "type": "array",
+    "syntax": "array.find(callback(element))",
+    "example": "[5, 12, 8, 130].find(n => n > 10)",
+    "result": "12"
+  },
+  {
+    "method": "push()",
+    "type": "array",
+    "syntax": "array.push(element1, ...)",
+    "example": "const nums = [10, 20]; nums.push(30)",
+    "result": "3 (new array length)"
+  },
+  {
+    "method": "slice()",
+    "type": "array",
+    "syntax": "array.slice(start, end)",
+    "example": "[\"a\", \"b\", \"c\", \"d\"].slice(1, 3)",
+    "result": "[\"b\", \"c\"]"
+  },
+  {
+    "method": "join()",
+    "type": "array",
+    "syntax": "array.join(separator)",
+    "example": "[\"HTML\", \"CSS\", \"JS\"].join(\" - \")",
+    "result": "\"HTML - CSS - JS\""
+  },
+  {
+    "method": "toUpperCase()",
+    "type": "string",
+    "syntax": "string.toUpperCase()",
+    "example": "\"javascript\".toUpperCase()",
+    "result": "\"JAVASCRIPT\""
+  },
+  {
+    "method": "toLowerCase()",
+    "type": "string",
+    "syntax": "string.toLowerCase()",
+    "example": "\"WEB DEV\".toLowerCase()",
+    "result": "\"web dev\""
+  },
+  {
+    "method": "trim()",
+    "type": "string",
+    "syntax": "string.trim()",
+    "example": "\"   hello world   \".trim()",
+    "result": "\"hello world\""
+  },
+  {
+    "method": "split()",
+    "type": "string",
+    "syntax": "string.split(separator)",
+    "example": "\"red,green,blue\".split(\",\")",
+    "result": "[\"red\", \"green\", \"blue\"]"
+  },
+  {
+    "method": "replace()",
+    "type": "string",
+    "syntax": "string.replace(searchValue, newValue)",
+    "example": "\"Hello Java\".replace(\"Java\", \"JS\")",
+    "result": "\"Hello JS\""
+  },
+  {
+    "method": "indexOf()",
+    "type": "string",
+    "syntax": "string.indexOf(searchValue)",
+    "example": "\"Frontend\".indexOf(\"end\")",
+    "result": "5"
+  },
+  {
+    "method": "substring()",
+    "type": "string",
+    "syntax": "string.substring(startIndex, endIndex)",
+    "example": "\"Developer\".substring(0, 4)",
+    "result": "\"Deve\""
+  }
+]

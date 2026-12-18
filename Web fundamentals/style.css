@@ -1,0 +1,256 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #1e293b;
+  line-height: 1.5;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.site-header {
+  background-color: #1e293b;
+  color: #ffffff;
+  text-align: center;
+  padding: 24px 16px;
+}
+
+.site-header h1 {
+  font-size: 2rem;
+  margin-bottom: 4px;
+}
+
+.site-header p {
+  color: #cbd5e1;
+  font-size: 0.95rem;
+}
+
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 24px auto;
+  padding: 0 16px;
+  flex: 1;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  background-color: #ffffff;
+  padding: 16px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  margin-bottom: 18px;
+}
+
+.control-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1 1 240px;
+}
+
+.control-group label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #475569;
+}
+
+.control-group input,
+.control-group select {
+  padding: 10px 12px;
+  font-size: 0.95rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background-color: #ffffff;
+  color: #1e293b;
+  transition: border-color 0.2s ease;
+}
+
+.control-group input:focus,
+.control-group select:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.output-box {
+  background-color: #0f172a;
+  color: #e2e8f0;
+  padding: 16px 20px;
+  border-radius: 8px;
+  margin-bottom: 22px;
+  border-left: 5px solid #3b82f6;
+}
+
+.output-box h2 {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #93c5fd;
+  margin-bottom: 6px;
+}
+
+#outputText {
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 0.95rem;
+  word-break: break-word;
+}
+
+.status-msg {
+  text-align: center;
+  font-size: 1rem;
+  color: #64748b;
+  margin: 16px 0;
+}
+
+.status-msg:empty {
+  display: none;
+}
+
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.method-card {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 16px;
+  flex: 0 1 calc(33.333% - 11px);
+  min-width: 240px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.method-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(15, 23, 42, 0.08);
+  border-color: #93c5fd;
+}
+
+.method-card.active {
+  border-color: #2563eb;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.14);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  gap: 8px;
+}
+
+.card-header h3 {
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 1.1rem;
+  color: #0f172a;
+}
+
+.badge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: 12px;
+}
+
+.badge.array {
+  background-color: #dbeafe;
+  color: #1d4ed8;
+}
+
+.badge.string {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+.field-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #64748b;
+  margin-top: 8px;
+  margin-bottom: 4px;
+}
+
+.code-block {
+  display: block;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 0.86rem;
+  background-color: #f1f5f9;
+  color: #0f172a;
+  padding: 8px 10px;
+  border-radius: 5px;
+  word-break: break-word;
+}
+
+.card-hint {
+  margin-top: 10px;
+  font-size: 0.78rem;
+  color: #64748b;
+}
+
+.card-details {
+  display: none;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed #cbd5e1;
+}
+
+.method-card.active .card-details {
+  display: block;
+}
+
+.site-footer {
+  text-align: center;
+  padding: 16px;
+  background-color: #e2e8f0;
+  color: #475569;
+  font-size: 0.85rem;
+  margin-top: 30px;
+}
+
+/* Tablet layout */
+@media (max-width: 768px) {
+  .container {
+    margin: 16px auto;
+  }
+
+  .method-card {
+    flex: 0 1 calc(50% - 8px);
+  }
+}
+
+/* Mobile layout */
+@media (max-width: 480px) {
+  .site-header {
+    padding: 18px 12px;
+  }
+
+  .site-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .controls {
+    flex-direction: column;
+    padding: 12px;
+  }
+
+  .control-group {
+    flex: 1 1 100%;
+  }
+
+  .method-card {
+    flex: 1 1 100%;
+    min-width: 0;
+  }
+}

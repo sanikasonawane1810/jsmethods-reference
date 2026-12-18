@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JSMethods - JavaScript Methods Reference</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>JSMethods</h1>
+    <p>JavaScript Array &amp; String Methods Reference</p>
+  </header>
+
+  <main class="container">
+    <section class="controls" aria-label="Search and sort methods">
+      <div class="control-group">
+        <label for="searchInput">Search</label>
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search by method name or type (array / string)..."
+        >
+      </div>
+
+      <div class="control-group">
+        <label for="sortSelect">Sort By</label>
+        <select id="sortSelect">
+          <option value="default">Default Order</option>
+          <option value="name">Method Name (A-Z)</option>
+          <option value="type">Type (Array / String)</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="output-box" id="outputBox" aria-live="polite">
+      <h2>Output Box</h2>
+      <p id="outputText">Double-click any method card to run its example and see the output here.</p>
+    </section>
+
+    <section class="methods-section" aria-label="JavaScript methods list">
+      <p id="statusMessage" class="status-msg"></p>
+      <div id="cardsContainer" class="cards-container"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>JSMethods Reference &bull; HTML, CSS &amp; JavaScript Case Study</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
